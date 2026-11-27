@@ -1,0 +1,3796 @@
+fileFormatVersion: 2
+guid: fecc7afa61a227b4ba4e4a3d62f3701d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1911787325532917730
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_0"
+  - first:
+      213: -3845955451999683152
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_1"
+  - first:
+      213: -4842743080272837738
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_2"
+  - first:
+      213: -3299943902947846359
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_3"
+  - first:
+      213: -747771875131641255
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_4"
+  - first:
+      213: 7461451080069908315
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_5"
+  - first:
+      213: -444005658274108986
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_6"
+  - first:
+      213: -717452177691430708
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_7"
+  - first:
+      213: -1335591903636064038
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_8"
+  - first:
+      213: 7371293412236296070
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_9"
+  - first:
+      213: -3419937942796998362
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_10"
+  - first:
+      213: -5072002137186169854
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_11"
+  - first:
+      213: 457536429425669259
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_12"
+  - first:
+      213: 1284272988510884530
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_13"
+  - first:
+      213: 3427156881018808470
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_14"
+  - first:
+      213: -8496421502904047571
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_15"
+  - first:
+      213: 5095865372566746169
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_16"
+  - first:
+      213: -7066648068152433282
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_17"
+  - first:
+      213: -7354018969486050905
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_18"
+  - first:
+      213: 2123125046695682988
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_19"
+  - first:
+      213: 8667900915499496645
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_20"
+  - first:
+      213: -731686818536159908
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_21"
+  - first:
+      213: 3274862949278453314
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_22"
+  - first:
+      213: 5760429042295153977
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_23"
+  - first:
+      213: 7458755093949211791
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_24"
+  - first:
+      213: 99718601428599115
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_25"
+  - first:
+      213: -7292283562191672243
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_26"
+  - first:
+      213: -4057334252201897691
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_27"
+  - first:
+      213: -4349350484812389762
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_28"
+  - first:
+      213: 8180210491297040615
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_29"
+  - first:
+      213: -4089528454677516689
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_30"
+  - first:
+      213: -4610634583676635128
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_31"
+  - first:
+      213: 5038904264190894915
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_32"
+  - first:
+      213: 4962949558041257833
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_33"
+  - first:
+      213: 8843541930404468652
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_34"
+  - first:
+      213: -6459683217728815412
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_35"
+  - first:
+      213: -8229025981521949195
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_36"
+  - first:
+      213: 1338642669377005018
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_37"
+  - first:
+      213: -2799596993408614123
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_38"
+  - first:
+      213: 6347868497993410122
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_39"
+  - first:
+      213: -6504228410559571567
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_40"
+  - first:
+      213: 4113675510035574461
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_41"
+  - first:
+      213: 5793387485499266542
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_42"
+  - first:
+      213: -6745553439739293574
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_43"
+  - first:
+      213: 6880797722146155943
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_44"
+  - first:
+      213: -7908966539439121764
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_45"
+  - first:
+      213: -8084479240954646048
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_46"
+  - first:
+      213: -6103207904317599563
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_47"
+  - first:
+      213: 444766517260149691
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_48"
+  - first:
+      213: -5285934580249134391
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_49"
+  - first:
+      213: 7956661901200553123
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_50"
+  - first:
+      213: -7555709277727764745
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_51"
+  - first:
+      213: 6176144940683534928
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_52"
+  - first:
+      213: -6162610013792142643
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_53"
+  - first:
+      213: -5881882824281035491
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_54"
+  - first:
+      213: 674571871610289555
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_55"
+  - first:
+      213: 2830168610407507880
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_56"
+  - first:
+      213: -328277267904082808
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_57"
+  - first:
+      213: 4413719443300933709
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_58"
+  - first:
+      213: -3692563364520306877
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_59"
+  - first:
+      213: -8596413958738185581
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_60"
+  - first:
+      213: 8971227448814268496
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_61"
+  - first:
+      213: 625889511116130310
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_62"
+  - first:
+      213: -4289786124645577833
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_63"
+  - first:
+      213: -1808013401517229103
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_64"
+  - first:
+      213: -7132346776878485014
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_65"
+  - first:
+      213: -1691080539700787809
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_66"
+  - first:
+      213: -982527019017105210
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_67"
+  - first:
+      213: 2528073523902456810
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_68"
+  - first:
+      213: -7927428488503283984
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_69"
+  - first:
+      213: 6834373855939442531
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_70"
+  - first:
+      213: -7096196433874044271
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_71"
+  - first:
+      213: -5797324486972966216
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_72"
+  - first:
+      213: -5929547417445209972
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_73"
+  - first:
+      213: -282612639640139922
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_74"
+  - first:
+      213: -6181872335618120085
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_75"
+  - first:
+      213: 936819057327171038
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_76"
+  - first:
+      213: -2478118800229238706
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_77"
+  - first:
+      213: -8784740545024176898
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_78"
+  - first:
+      213: -6630935849695278713
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_79"
+  - first:
+      213: -6436509166479442330
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_80"
+  - first:
+      213: 681812735104022802
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_81"
+  - first:
+      213: -9153402107412106102
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_82"
+  - first:
+      213: -4811792570206752723
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_83"
+  - first:
+      213: -1669729284863987264
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_84"
+  - first:
+      213: 4432094053892103524
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_85"
+  - first:
+      213: 3885520254831794698
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_86"
+  - first:
+      213: -3650581843355190260
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_87"
+  - first:
+      213: 7841986397938182776
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_88"
+  - first:
+      213: 1366496002270112882
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_89"
+  - first:
+      213: -9081521434750744417
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_90"
+  - first:
+      213: -3927836657377127735
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_91"
+  - first:
+      213: 4799176105615431112
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_92"
+  - first:
+      213: 3681551654951951395
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_93"
+  - first:
+      213: 4874361773718000379
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_94"
+  - first:
+      213: 7068013637483465419
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_95"
+  - first:
+      213: 7807205708139952512
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_96"
+  - first:
+      213: -3375872043996329540
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_97"
+  - first:
+      213: 4300865114532274907
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_98"
+  - first:
+      213: 5234520803069459265
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_99"
+  - first:
+      213: -6224450560282870509
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_100"
+  - first:
+      213: 5050430760054376665
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_101"
+  - first:
+      213: -1734911989582658211
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_102"
+  - first:
+      213: -4314357441184807608
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_103"
+  - first:
+      213: -7643273089782906591
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_104"
+  - first:
+      213: -8181397984981956269
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_105"
+  - first:
+      213: -296415167069716670
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_106"
+  - first:
+      213: 7358007593861045526
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_107"
+  - first:
+      213: -9175589137465553811
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_108"
+  - first:
+      213: 2684854053549701597
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_109"
+  - first:
+      213: -1333216656815761372
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_110"
+  - first:
+      213: -5997374651432548521
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_111"
+  - first:
+      213: 5817324146472217785
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_112"
+  - first:
+      213: 6933861748524860074
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_113"
+  - first:
+      213: -2623029273391807766
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_114"
+  - first:
+      213: -2851045783030314887
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_115"
+  - first:
+      213: -7717648307679199198
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_116"
+  - first:
+      213: -2170617511387273566
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_117"
+  - first:
+      213: 8867844308835010039
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_118"
+  - first:
+      213: -8311388863306411963
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_119"
+  - first:
+      213: -758884015715106376
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_120"
+  - first:
+      213: 7347558535157712831
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_121"
+  - first:
+      213: 8179388543348746582
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_122"
+  - first:
+      213: 904946378232309482
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_123"
+  - first:
+      213: 1245061080401355160
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_124"
+  - first:
+      213: 4113860439472778347
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_125"
+  - first:
+      213: -2920869630501595810
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_126"
+  - first:
+      213: -8604232713970692630
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_127"
+  - first:
+      213: 1925352811463627759
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_128"
+  - first:
+      213: 6434974894300129216
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_129"
+  - first:
+      213: -8599504366945758115
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_130"
+  - first:
+      213: 6787671402108310832
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_131"
+  - first:
+      213: -4897633153467406581
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_132"
+  - first:
+      213: 5880255982812806191
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_133"
+  - first:
+      213: -7274740256821570277
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_134"
+  - first:
+      213: -6888707089247606584
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_135"
+  - first:
+      213: 1278620460199776706
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_136"
+  - first:
+      213: 5390190865275448839
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_137"
+  - first:
+      213: 8933751089668228550
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_138"
+  - first:
+      213: 606557849579826970
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_139"
+  - first:
+      213: 5659351343833727571
+    second: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_140"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_0"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1146
+        width: 142
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efcb788178088a10800000000000000
+      internalID: 1911787325532917730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_1"
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1074
+        width: 172
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdf495a4eb60aac0800000000000000
+      internalID: -3845955451999683152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_2"
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1076
+        width: 231
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6934bd193de1bccb0800000000000000
+      internalID: -4842743080272837738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_3"
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1191
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927d31e018e3432d0800000000000000
+      internalID: -3299943902947846359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_4"
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 1185
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95230c101716f95f0800000000000000
+      internalID: -747771875131641255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_5"
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1110
+        width: 88
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57858099366c8760800000000000000
+      internalID: 7461451080069908315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_6"
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1199
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9ee4cc43396d9f0800000000000000
+      internalID: -444005658274108986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_7"
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1011
+        width: 186
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc03f5dab091b06f0800000000000000
+      internalID: -717452177691430708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_8"
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1017
+        width: 178
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad872ea6d36077de0800000000000000
+      internalID: -1335591903636064038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_9"
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1078
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f758bbd481c4660800000000000000
+      internalID: 7371293412236296070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_10"
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1074
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62964b58f80f980d0800000000000000
+      internalID: -3419937942796998362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_11"
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1084
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c0ff8cde0ac99b0800000000000000
+      internalID: -5072002137186169854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_12"
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1108
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84b7bb55fe795600800000000000000
+      internalID: 457536429425669259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_13"
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1108
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b212da8a77a2d110800000000000000
+      internalID: 1284272988510884530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_14"
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 1114
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69869a28605bf8f20800000000000000
+      internalID: 3427156881018808470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_15"
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1092
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d28e969b8a5a61a80800000000000000
+      internalID: -8496421502904047571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_16"
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 1084
+        width: 71
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934fd0bae8628b640800000000000000
+      internalID: 5095865372566746169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_17"
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1145
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75e211d5093eed90800000000000000
+      internalID: -7066648068152433282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_18"
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1136
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a9bc44e5b641f990800000000000000
+      internalID: -7354018969486050905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_19"
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1137
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca3e70e2bfad67d10800000000000000
+      internalID: 2123125046695682988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_20"
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1124
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c471a845f19a4870800000000000000
+      internalID: 8667900915499496645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_21"
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 1126
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55015617b688d5f0800000000000000
+      internalID: -731686818536159908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_22"
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 1138
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e84db5086a27d20800000000000000
+      internalID: 3274862949278453314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_23"
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1122
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935a8d3a1b721ff40800000000000000
+      internalID: 5760429042295153977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_24"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1140
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f846a716d32d28760800000000000000
+      internalID: 7458755093949211791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_25"
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1148
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4186a72a85426100800000000000000
+      internalID: 99718601428599115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_26"
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1155
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4c25228cba9cca90800000000000000
+      internalID: -7292283562191672243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_27"
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1144
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5211b7a8ef371b7c0800000000000000
+      internalID: -4057334252201897691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_28"
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1124
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72a51527c004a3c0800000000000000
+      internalID: -4349350484812389762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_29"
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1136
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e80fa9e912f58170800000000000000
+      internalID: 8180210491297040615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_30"
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1126
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6e2818a9831f37c0800000000000000
+      internalID: -4089528454677516689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_31"
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 1124
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808b2da364cb300c0800000000000000
+      internalID: -4610634583676635128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_32"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1151
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343ac442bb8cde540800000000000000
+      internalID: 5038904264190894915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_33"
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1122
+        width: 39
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9672b350450ffd440800000000000000
+      internalID: 4962949558041257833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_34"
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1128
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca7d706d7829aba70800000000000000
+      internalID: 8843541930404468652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_35"
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1138
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cceb8bd96589a56a0800000000000000
+      internalID: -6459683217728815412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_36"
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 1122
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd8ce31870accd80800000000000000
+      internalID: -8229025981521949195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_37"
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 1102
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5a5655a60d39210800000000000000
+      internalID: 1338642669377005018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_38"
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1122
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511c0ad0e55d529d0800000000000000
+      internalID: -2799596993408614123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_39"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1084
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a462ac734c8281850800000000000000
+      internalID: 6347868497993410122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_40"
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1084
+        width: 33
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199d792b8b65cb5a0800000000000000
+      internalID: -6504228410559571567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_41"
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 1116
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbee4e8c416b61930800000000000000
+      internalID: 4113675510035574461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_42"
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1115
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5906f293f366050800000000000000
+      internalID: 5793387485499266542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_43"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 15
+        width: 1006
+        height: 1058
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70dce2d2eaf262a0800000000000000
+      internalID: -6745553439739293574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_44"
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1028
+        width: 24
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ada6df72118d7f50800000000000000
+      internalID: 6880797722146155943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_45"
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1060
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ad74cf5d4bd3290800000000000000
+      internalID: -7908966539439121764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_46"
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 1046
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1f0e8b6f82ecf80800000000000000
+      internalID: -8084479240954646048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_47"
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1030
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b01bc84fbc0d4ba0800000000000000
+      internalID: -6103207904317599563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_48"
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1035
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3674d7ac02c2600800000000000000
+      internalID: 444766517260149691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_49"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 946
+        width: 138
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cafb4e518694a6b0800000000000000
+      internalID: -5285934580249134391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_50"
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1014
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a471fac7ddbb6e60800000000000000
+      internalID: 7956661901200553123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_51"
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 948
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fec9ea917ab42790800000000000000
+      internalID: -7555709277727764745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_52"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 940
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052a4c6d91316b550800000000000000
+      internalID: 6176144940683534928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_53"
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 0
+        width: 234
+        height: 999
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca77a6e7d20a7aa0800000000000000
+      internalID: -6162610013792142643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_54"
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 801
+        width: 76
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1de1402cba5f5ea0800000000000000
+      internalID: -5881882824281035491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_55"
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 909
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d3dce0b8f8c5900800000000000000
+      internalID: 674571871610289555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_56"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 897
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7ecc53b57c64720800000000000000
+      internalID: 2830168610407507880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_57"
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 888
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ccdba6099b17bf0800000000000000
+      internalID: -328277267904082808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_58"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 841
+        width: 78
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40ef24e27ea04d30800000000000000
+      internalID: 4413719443300933709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_59"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 843
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347552b1f2161ccc0800000000000000
+      internalID: -3692563364520306877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_60"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 744
+        width: 82
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392733fdc0763b880800000000000000
+      internalID: -8596413958738185581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_61"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 778
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050fec545d3308c70800000000000000
+      internalID: 8971227448814268496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_62"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 753
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60848bab13b9fa800800000000000000
+      internalID: 625889511116130310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_63"
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 755
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bc9167f3e9774c0800000000000000
+      internalID: -4289786124645577833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_64"
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 745
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db7b6df365a8e6e0800000000000000
+      internalID: -1808013401517229103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_65"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 615
+        width: 94
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1714d2560d40d90800000000000000
+      internalID: -7132346776878485014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_66"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 744
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f950f8875331888e0800000000000000
+      internalID: -1691080539700787809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_67"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 737
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c01341c1ec5d52f0800000000000000
+      internalID: -982527019017105210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_68"
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 729
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3a646c975851320800000000000000
+      internalID: 2528073523902456810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_69"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 712
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe23708acd1cf190800000000000000
+      internalID: -7927428488503283984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_70"
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 733
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367bc79dfc298de50800000000000000
+      internalID: 6834373855939442531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_71"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 706
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a3b8ec0fe358d90800000000000000
+      internalID: -7096196433874044271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_72"
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 698
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba7d4a3814cb8fa0800000000000000
+      internalID: -5797324486972966216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_73"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 650
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88e7583a0406bda0800000000000000
+      internalID: -5929547417445209972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_74"
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 661
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67c6353d45f31cf0800000000000000
+      internalID: -282612639640139922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_75"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 634
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66eaac1dd3953aa0800000000000000
+      internalID: -6181872335618120085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_76"
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 634
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed56dca18ff300d00800000000000000
+      internalID: 936819057327171038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_77"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 529
+        width: 84
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e487e11b414fb9dd0800000000000000
+      internalID: -2478118800229238706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_78"
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 606
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcccd19405561680800000000000000
+      internalID: -8784740545024176898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_79"
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 618
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78982861afe2af3a0800000000000000
+      internalID: -6630935849695278713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_80"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 564
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e7272e30deca6a0800000000000000
+      internalID: -6436509166479442330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_81"
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 528
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2197637f119467900800000000000000
+      internalID: 681812735104022802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_82"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 536
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a84b365b74598f080800000000000000
+      internalID: -9153402107412106102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_83"
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 527
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2076ffb624193db0800000000000000
+      internalID: -4811792570206752723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_84"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 457
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c17d90ef0ee3d8e0800000000000000
+      internalID: -1669729284863987264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_85"
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 449
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d1c5d4f06f18d30800000000000000
+      internalID: 4432094053892103524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_86"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 493
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a95dcd5142ce530800000000000000
+      internalID: 3885520254831794698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_87"
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 479
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cb253b727865dc0800000000000000
+      internalID: -3650581843355190260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_88"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 477
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87aec8e841554dc60800000000000000
+      internalID: 7841986397938182776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_89"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 455
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c2d42cfd4c6f210800000000000000
+      internalID: 1366496002270112882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_90"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 503
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98069dfe54f7f180800000000000000
+      internalID: -9081521434750744417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_91"
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 448
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c25745ee558d79c0800000000000000
+      internalID: -3927836657377127735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_92"
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 455
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c510cdad391a9240800000000000000
+      internalID: 4799176105615431112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_93"
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 409
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c99a779bf771330800000000000000
+      internalID: 3681551654951951395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_94"
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 431
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2543d253635a340800000000000000
+      internalID: 4874361773718000379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_95"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 409
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca81d194f0a61260800000000000000
+      internalID: 7068013637483465419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_96"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 389
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089751a2a34c85c60800000000000000
+      internalID: 7807205708139952512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_97"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 377
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb94d6a134e7621d0800000000000000
+      internalID: -3375872043996329540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_98"
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 286
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2e092e80ebfab30800000000000000
+      internalID: 4300865114532274907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_99"
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 341
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14bf85ccfe0c4a840800000000000000
+      internalID: 5234520803069459265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_100"
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 344
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dbb58a13f4e99a0800000000000000
+      internalID: -6224450560282870509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_101"
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 270
+        width: 45
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d84fb7940cb61640800000000000000
+      internalID: 5050430760054376665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_102"
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 216
+        width: 59
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d550c58ccba5ce7e0800000000000000
+      internalID: -1734911989582658211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_103"
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 302
+        width: 17
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845cd1404c25024c0800000000000000
+      internalID: -4314357441184807608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_104"
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 266
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1210032ee93ade590800000000000000
+      internalID: -7643273089782906591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_105"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 158
+        width: 116
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359cd0b21e5d57e80800000000000000
+      internalID: -8181397984981956269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_106"
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 235
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f75ccd9fbe2ebf0800000000000000
+      internalID: -296415167069716670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_107"
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 176
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd6b61ce4ec1660800000000000000
+      internalID: 7358007593861045526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_108"
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 144
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cce683b42c9a080800000000000000
+      internalID: -9175589137465553811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_109"
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 63
+        width: 139
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9f8976984824520800000000000000
+      internalID: 2684854053549701597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_110"
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 134
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428dcd9a3867f7de0800000000000000
+      internalID: -1333216656815761372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_111"
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 162
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7574e6ca78b05cca0800000000000000
+      internalID: -5997374651432548521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_112"
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 154
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc67cd5d794bb050800000000000000
+      internalID: 5817324146472217785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_113"
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 142
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa24e7ae5860a3060800000000000000
+      internalID: 6933861748524860074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_114"
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 150
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2c704f5c0299bd0800000000000000
+      internalID: -2623029273391807766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_115"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 144
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9784a1047fc0f68d0800000000000000
+      internalID: -2851045783030314887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_116"
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 144
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 220036701c765e490800000000000000
+      internalID: -7717648307679199198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_117"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 144
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6e482bfda60e1e0800000000000000
+      internalID: -2170617511387273566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_118"
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 144
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5849f3a69e01b70800000000000000
+      internalID: 8867844308835010039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_119"
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 144
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540db7c4dd308ac80800000000000000
+      internalID: -8311388863306411963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_120"
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 115
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b144992207e775f0800000000000000
+      internalID: -758884015715106376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_121"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 142
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb707760f85c7f560800000000000000
+      internalID: 7347558535157712831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_122"
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 128
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659a33e3b86038170800000000000000
+      internalID: 8179388543348746582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_123"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 23
+        width: 188
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae62057bfe30f8c00800000000000000
+      internalID: 904946378232309482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_124"
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 127
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891acfcb478574110800000000000000
+      internalID: 1245061080401355160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_125"
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 125
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6cae46064e571930800000000000000
+      internalID: 4113860439472778347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_126"
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 128
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55d9b6eb8cf677d0800000000000000
+      internalID: -2920869630501595810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_127"
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 114
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed4bfe0fef979880800000000000000
+      internalID: -8604232713970692630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_128"
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 128
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3d69a5e2a38ba10800000000000000
+      internalID: 1925352811463627759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_129"
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 94
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7e059829f9d4950800000000000000
+      internalID: 6434974894300129216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_130"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 93
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5417c3275c68a880800000000000000
+      internalID: -8599504366945758115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_131"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 52
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0355eb67d27a23e50800000000000000
+      internalID: 6787671402108310832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_132"
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 81
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07266f789c180cb0800000000000000
+      internalID: -4897633153467406581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_133"
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 65
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c3ce359adda9150800000000000000
+      internalID: 5880255982812806191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_134"
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 69
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b159ae6974eea0b90800000000000000
+      internalID: -7274740256821570277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_135"
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 51
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c86ea776656660a0800000000000000
+      internalID: -6888707089247606584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_136"
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 67
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c111ccb8829eb110800000000000000
+      internalID: 1278620460199776706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_137"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 77
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e6c44980ecdca40800000000000000
+      internalID: 5390190865275448839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_138"
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 59
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c50f63784f0bfb70800000000000000
+      internalID: 8933751089668228550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_139"
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 70
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f2ee7862dea6800800000000000000
+      internalID: 606557849579826970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_140"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 33
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352c65c001e0a8e40800000000000000
+      internalID: 5659351343833727571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_0": 1911787325532917730
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_1": -3845955451999683152
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_10": -3419937942796998362
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_100": -6224450560282870509
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_101": 5050430760054376665
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_102": -1734911989582658211
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_103": -4314357441184807608
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_104": -7643273089782906591
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_105": -8181397984981956269
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_106": -296415167069716670
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_107": 7358007593861045526
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_108": -9175589137465553811
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_109": 2684854053549701597
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_11": -5072002137186169854
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_110": -1333216656815761372
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_111": -5997374651432548521
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_112": 5817324146472217785
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_113": 6933861748524860074
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_114": -2623029273391807766
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_115": -2851045783030314887
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_116": -7717648307679199198
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_117": -2170617511387273566
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_118": 8867844308835010039
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_119": -8311388863306411963
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_12": 457536429425669259
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_120": -758884015715106376
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_121": 7347558535157712831
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_122": 8179388543348746582
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_123": 904946378232309482
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_124": 1245061080401355160
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_125": 4113860439472778347
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_126": -2920869630501595810
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_127": -8604232713970692630
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_128": 1925352811463627759
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_129": 6434974894300129216
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_13": 1284272988510884530
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_130": -8599504366945758115
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_131": 6787671402108310832
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_132": -4897633153467406581
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_133": 5880255982812806191
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_134": -7274740256821570277
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_135": -6888707089247606584
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_136": 1278620460199776706
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_137": 5390190865275448839
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_138": 8933751089668228550
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_139": 606557849579826970
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_14": 3427156881018808470
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_140": 5659351343833727571
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_15": -8496421502904047571
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_16": 5095865372566746169
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_17": -7066648068152433282
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_18": -7354018969486050905
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_19": 2123125046695682988
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_2": -4842743080272837738
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_20": 8667900915499496645
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_21": -731686818536159908
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_22": 3274862949278453314
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_23": 5760429042295153977
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_24": 7458755093949211791
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_25": 99718601428599115
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_26": -7292283562191672243
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_27": -4057334252201897691
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_28": -4349350484812389762
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_29": 8180210491297040615
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_3": -3299943902947846359
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_30": -4089528454677516689
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_31": -4610634583676635128
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_32": 5038904264190894915
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_33": 4962949558041257833
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_34": 8843541930404468652
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_35": -6459683217728815412
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_36": -8229025981521949195
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_37": 1338642669377005018
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_38": -2799596993408614123
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_39": 6347868497993410122
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_4": -747771875131641255
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_40": -6504228410559571567
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_41": 4113675510035574461
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_42": 5793387485499266542
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_43": -6745553439739293574
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_44": 6880797722146155943
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_45": -7908966539439121764
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_46": -8084479240954646048
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_47": -6103207904317599563
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_48": 444766517260149691
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_49": -5285934580249134391
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_5": 7461451080069908315
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_50": 7956661901200553123
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_51": -7555709277727764745
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_52": 6176144940683534928
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_53": -6162610013792142643
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_54": -5881882824281035491
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_55": 674571871610289555
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_56": 2830168610407507880
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_57": -328277267904082808
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_58": 4413719443300933709
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_59": -3692563364520306877
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_6": -444005658274108986
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_60": -8596413958738185581
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_61": 8971227448814268496
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_62": 625889511116130310
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_63": -4289786124645577833
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_64": -1808013401517229103
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_65": -7132346776878485014
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_66": -1691080539700787809
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_67": -982527019017105210
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_68": 2528073523902456810
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_69": -7927428488503283984
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_7": -717452177691430708
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_70": 6834373855939442531
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_71": -7096196433874044271
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_72": -5797324486972966216
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_73": -5929547417445209972
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_74": -282612639640139922
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_75": -6181872335618120085
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_76": 936819057327171038
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_77": -2478118800229238706
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_78": -8784740545024176898
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_79": -6630935849695278713
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_8": -1335591903636064038
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_80": -6436509166479442330
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_81": 681812735104022802
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_82": -9153402107412106102
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_83": -4811792570206752723
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_84": -1669729284863987264
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_85": 4432094053892103524
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_86": 3885520254831794698
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_87": -3650581843355190260
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_88": 7841986397938182776
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_89": 1366496002270112882
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_9": 7371293412236296070
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_90": -9081521434750744417
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_91": -3927836657377127735
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_92": 4799176105615431112
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_93": 3681551654951951395
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_94": 4874361773718000379
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_95": 7068013637483465419
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_96": 7807205708139952512
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_97": -3375872043996329540
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_98": 4300865114532274907
+      "\u015Eeffaf yumu\u015Fak beyaz \u0131\u015F\u0131k noktas\u0131_99": 5234520803069459265
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

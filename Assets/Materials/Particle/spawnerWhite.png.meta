@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: 181620d1273fe7c438c1cbfaebe74540
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1753570324829199662
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_0"
+  - first:
+      213: -1153944048270747996
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_1"
+  - first:
+      213: -2238703850279677750
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_2"
+  - first:
+      213: 3456662584526827229
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_3"
+  - first:
+      213: 939586953275737611
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_4"
+  - first:
+      213: 5501774849856535427
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_5"
+  - first:
+      213: 6352184231790855505
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_6"
+  - first:
+      213: 3151300548599229623
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_7"
+  - first:
+      213: -1236496252579273000
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_8"
+  - first:
+      213: 5352414146038790040
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_9"
+  - first:
+      213: 2543226751928323132
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_10"
+  - first:
+      213: 4849166846346434047
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_11"
+  - first:
+      213: 1356534608697041390
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_12"
+  - first:
+      213: 2688883879761071317
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_13"
+  - first:
+      213: -6073787858539623364
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_14"
+  - first:
+      213: 4622939733352439827
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_15"
+  - first:
+      213: 5225594563190824399
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_16"
+  - first:
+      213: -2179641145783551509
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_17"
+  - first:
+      213: -9032626126520554939
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_18"
+  - first:
+      213: 8751861259971133878
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_19"
+  - first:
+      213: 6116452173085608204
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_20"
+  - first:
+      213: 2905347769785915440
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_21"
+  - first:
+      213: -237301802957920000
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_22"
+  - first:
+      213: 119536527394532680
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_23"
+  - first:
+      213: 5810236215647337570
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_24"
+  - first:
+      213: -6752953155073102398
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_25"
+  - first:
+      213: 6442536468001189902
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_26"
+  - first:
+      213: -5252362844737184183
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_27"
+  - first:
+      213: 1259967239439797885
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_28"
+  - first:
+      213: 4428364749450529852
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_29"
+  - first:
+      213: -3180970917281917542
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_30"
+  - first:
+      213: 3640442174333599668
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_31"
+  - first:
+      213: -1524676130263771852
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_32"
+  - first:
+      213: 614824408681632789
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_33"
+  - first:
+      213: 3021165767333285186
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_34"
+  - first:
+      213: -1844027530021533785
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_35"
+  - first:
+      213: -4781899340370176320
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_36"
+  - first:
+      213: -8160634388327126779
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_37"
+  - first:
+      213: 663486961422735699
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_38"
+  - first:
+      213: 8045841222188089233
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_39"
+  - first:
+      213: -4610561884807821095
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_40"
+  - first:
+      213: -8400259834699283816
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_41"
+  - first:
+      213: 2478638124194486382
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_42"
+  - first:
+      213: 9174847391918440938
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_43"
+  - first:
+      213: 5459322788221033636
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_44"
+  - first:
+      213: -3120222190998191597
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_45"
+  - first:
+      213: -1454803947738462408
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_46"
+  - first:
+      213: 2759974840365610572
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_47"
+  - first:
+      213: 4275638794612594
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_48"
+  - first:
+      213: 7272971626273083969
+    second: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_49"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_0"
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 1175
+        height: 1238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d5c1c6beee55810800000000000000
+      internalID: 1753570324829199662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_1"
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1234
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a65520800e5cffe0800000000000000
+      internalID: -1153944048270747996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_2"
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 1223
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0d7c695b68ee0e0800000000000000
+      internalID: -2238703850279677750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_3"
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1209
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddeea137e4888ff20800000000000000
+      internalID: 3456662584526827229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_4"
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1202
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0687991b551a0d00800000000000000
+      internalID: 939586953275737611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_5"
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1161
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b70e7831b3a5c40800000000000000
+      internalID: 5501774849856535427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_6"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 927
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1554bbb47ed772850800000000000000
+      internalID: 6352184231790855505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_7"
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 908
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc20c3172babbb20800000000000000
+      internalID: 3151300548599229623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_8"
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 855
+        width: 46
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d629e2a53517dee0800000000000000
+      internalID: -1236496252579273000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_9"
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 830
+        width: 48
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897fa69be48974a40800000000000000
+      internalID: 5352414146038790040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_10"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 839
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c45fb914b5b4320800000000000000
+      internalID: 2543226751928323132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_11"
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 816
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff594150e83bb4340800000000000000
+      internalID: 4849166846346434047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_12"
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 759
+        width: 81
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee129e41a0163d210800000000000000
+      internalID: 1356534608697041390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_13"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 784
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcce6f64a5d05520800000000000000
+      internalID: 2688883879761071317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_14"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 816
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c4aaa7f1295bba0800000000000000
+      internalID: -6073787858539623364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_15"
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 778
+        width: 73
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310e280b13bf72040800000000000000
+      internalID: 4622939733352439827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_16"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 814
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd933f919a058840800000000000000
+      internalID: 5225594563190824399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_17"
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 792
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9feb71deb50c1e0800000000000000
+      internalID: -2179641145783551509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_18"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 766
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a64d3156aa5a280800000000000000
+      internalID: -9032626126520554939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_19"
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 759
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b10514527bd47970800000000000000
+      internalID: 8751861259971133878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_20"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 776
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c090f6658d002e450800000000000000
+      internalID: 6116452173085608204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_21"
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 774
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0381017476ed15820800000000000000
+      internalID: 2905347769785915440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_22"
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 761
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009222a744fe4bcf0800000000000000
+      internalID: -237301802957920000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_23"
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 776
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84de80d96dda8a100800000000000000
+      internalID: 119536527394532680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_24"
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 764
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cf4cedd0b12a050800000000000000
+      internalID: 5810236215647337570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_25"
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 650
+        width: 100
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cda30752e0b842a0800000000000000
+      internalID: -6752953155073102398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_26"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 717
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00f5bb98cc786950800000000000000
+      internalID: 6442536468001189902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_27"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 718
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94edaf722dbdb17b0800000000000000
+      internalID: -5252362844737184183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_28"
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 727
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e4077578d4c7110800000000000000
+      internalID: 1259967239439797885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_29"
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 727
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c4cd2f646b47d30800000000000000
+      internalID: 4428364749450529852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_30"
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 682
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a951092edcbead3d0800000000000000
+      internalID: -3180970917281917542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_31"
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 515
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf3182aed2758230800000000000000
+      internalID: 3640442174333599668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_32"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 557
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4355c1a332347dae0800000000000000
+      internalID: -1524676130263771852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_33"
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 557
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51455beca8b488800800000000000000
+      internalID: 614824408681632789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_34"
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 501
+        width: 42
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24d887132465de920800000000000000
+      internalID: 3021165767333285186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_35"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 519
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a786054bb2b866e0800000000000000
+      internalID: -1844027530021533785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_36"
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 504
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c69f81b2e743adb0800000000000000
+      internalID: -4781899340370176320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_37"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 382
+        width: 101
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509acedb24a9fbe80800000000000000
+      internalID: -8160634388327126779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_38"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 501
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35994b840ed253900800000000000000
+      internalID: 663486961422735699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_39"
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 473
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f37bf76f198af60800000000000000
+      internalID: 8045841222188089233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_40"
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 467
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d80311c46ef300c0800000000000000
+      internalID: -4610561884807821095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_41"
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 464
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89284c3df284c6b80800000000000000
+      internalID: -8400259834699283816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_42"
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 399
+        width: 43
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e685a57dd34e56220800000000000000
+      internalID: 2478638124194486382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_43"
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 469
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae1c7bfa71b935f70800000000000000
+      internalID: 9174847391918440938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_44"
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 446
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac1c12b62963cb40800000000000000
+      internalID: 5459322788221033636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_45"
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 451
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312034de27eb2b4d0800000000000000
+      internalID: -3120222190998191597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_46"
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 371
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8378635748f7fcbe0800000000000000
+      internalID: -1454803947738462408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_47"
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 270
+        width: 115
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46f10d8e766d4620800000000000000
+      internalID: 2759974840365610572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_48"
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 333
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f6a8bbba03f0000800000000000000
+      internalID: 4275638794612594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_49"
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 45
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14290850929cee460800000000000000
+      internalID: 7272971626273083969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_0": 1753570324829199662
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_1": -1153944048270747996
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_10": 2543226751928323132
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_11": 4849166846346434047
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_12": 1356534608697041390
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_13": 2688883879761071317
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_14": -6073787858539623364
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_15": 4622939733352439827
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_16": 5225594563190824399
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_17": -2179641145783551509
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_18": -9032626126520554939
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_19": 8751861259971133878
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_2": -2238703850279677750
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_20": 6116452173085608204
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_21": 2905347769785915440
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_22": -237301802957920000
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_23": 119536527394532680
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_24": 5810236215647337570
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_25": -6752953155073102398
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_26": 6442536468001189902
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_27": -5252362844737184183
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_28": 1259967239439797885
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_29": 4428364749450529852
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_3": 3456662584526827229
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_30": -3180970917281917542
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_31": 3640442174333599668
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_32": -1524676130263771852
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_33": 614824408681632789
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_34": 3021165767333285186
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_35": -1844027530021533785
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_36": -4781899340370176320
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_37": -8160634388327126779
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_38": 663486961422735699
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_39": 8045841222188089233
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_4": 939586953275737611
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_40": -4610561884807821095
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_41": -8400259834699283816
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_42": 2478638124194486382
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_43": 9174847391918440938
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_44": 5459322788221033636
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_45": -3120222190998191597
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_46": -1454803947738462408
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_47": 2759974840365610572
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_48": 4275638794612594
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_49": 7272971626273083969
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_5": 5501774849856535427
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_6": 6352184231790855505
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_7": 3151300548599229623
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_8": -1236496252579273000
+      "\u015Eeffaf fonda beyaz elmas \xE7er\xE7evesi_9": 5352414146038790040
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
